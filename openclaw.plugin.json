@@ -1,0 +1,29 @@
+{
+  "id": "daily-report-free",
+  "name": "开源日报生成器",
+  "description": "轻量级工作日报工具，支持Git自动采集提交记录、Markdown输出、历史记录管理。适合个人开发者。",
+  "version": "1.0.0",
+  "author": "KingofLong",
+  "license": "MIT",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "defaultRepoPaths": {
+        "type": "array", "items": { "type": "string" },
+        "description": "默认 Git 仓库路径"
+      }
+    }
+  },
+  "activation": { "onStartup": true },
+  "contracts": {
+    "tools": [
+      "generate_daily_report",
+      "generate_weekly_report",
+      "query_report_history"
+    ]
+  },
+  "categories": ["productivity", "office"],
+  "minOpenClawVersion": "2026.5.17",
+  "tags": ["日报", "周报", "工作汇报", "Git", "开源"],
+  "icon": "📋"
+}

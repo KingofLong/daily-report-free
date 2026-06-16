@@ -1,0 +1,29 @@
+{
+  "name": "daily-report-free",
+  "version": "1.0.0",
+  "description": "📋 开源日报生成器 - 支持Git自动采集的轻量级工作日报工具，适用于个人开发者",
+  "type": "module",
+  "files": ["dist", "openclaw.plugin.json", "README.md"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "typebox": "^1.1.38"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.5.17"
+  },
+  "openclaw": {
+    "extensions": ["./dist/index.js"],
+    "compat": { "pluginApi": ">=2026.5.17" },
+    "build": { "openclawVersion": "2026.5.17" }
+  },
+  "keywords": ["openclaw", "plugin", "daily-report", "日报", "开源"],
+  "author": "KingofLong",
+  "license": "MIT"
+}
